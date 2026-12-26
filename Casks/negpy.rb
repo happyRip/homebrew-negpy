@@ -1,9 +1,9 @@
 cask "negpy" do
-  version "0.71.1"
-  sha256 arm:   "42854b6506f99e08db829e0a7d12cc9c37bca5e6848cf06c0470d7b74169fc1b",
-         intel: "1b28b3fe4832d5c315fe0bdc70b8bd1307fdad60e06a8dbf081af7eab3b1ec9b"
+  version "0.72.0"
+  sha256 arm:   "bed87baafed4293e89d8cdb1b99ac7a8b0b67c004a144e098d4a280936307037",
+         intel: "918f37f4b4b954fb8771758567e622cbcbca73b01922d5d65ab283adc45fbe60"
 
-  arch arm: "arm64", intel: "1b28b3fe4832d5c315fe0bdc70b8bd1307fdad60e06a8dbf081af7eab3b1ec9b"
+  arch arm: "arm64", intel: "918f37f4b4b954fb8771758567e622cbcbca73b01922d5d65ab283adc45fbe60"
 
   url "https://github.com/marcinz606/NegPy/releases/download/#{version}/NegPy-#{version}-macOS-#{arch}.dmg"
   name "NegPy"
